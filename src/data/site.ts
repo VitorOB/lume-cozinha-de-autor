@@ -12,6 +12,7 @@ export const contact = {
   reservationUrl: "", // link de plataforma de reservas, se houver
   creatorName: "Vitor Otávio",
   creatorWhatsapp: "5531993628211",
+  creatorPortfolio: "https://portfolio.vitorotavio.workers.dev", // link do crédito no rodapé
 };
 
 export const creatorMessage =
@@ -320,7 +321,7 @@ export const footer = {
   creditPrefix: "Site demonstrativo",
   creditBy: "criado por",
   creditQuestion: "Quer um site assim para o seu restaurante?",
-  creditCta: "Fale comigo",
+  creditCta: "Veja meu portfólio",
   mediaCredit: "Fotos e vídeo: Pexels.",
   rights: "Marca e conteúdo fictícios.",
 };

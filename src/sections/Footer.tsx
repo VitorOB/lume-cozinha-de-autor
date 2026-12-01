@@ -1,11 +1,9 @@
 import { DemoTag } from "../components/DemoTag";
-import { whatsappLink } from "../data/site";
 import { useSite } from "../i18n/lang";
 
 export function Footer() {
   const { site, t } = useSite();
-  const { brand, contact, creatorMessage, footer, navigation, social } = site;
-  const creatorUrl = whatsappLink(contact.creatorWhatsapp, creatorMessage);
+  const { brand, contact, footer, navigation, social } = site;
   const creatorName = contact.creatorName.trim();
 
   return (
@@ -56,13 +54,13 @@ export function Footer() {
             {footer.creditPrefix}
             {creatorName && ` ${footer.creditBy} ${creatorName}`} — {footer.creditQuestion}{" "}
             <a
-              href={creatorUrl}
+              href={contact.creatorPortfolio}
               target="_blank"
               rel="noopener noreferrer"
               className="link-underline text-gold [&::after]:scale-x-100"
             >
               {footer.creditCta}
-              <span className="sr-only"> {t.viaWhatsAppNewTab}</span>
+              <span className="sr-only"> {t.newTab}</span>
             </a>
           </p>
           <p className="md:pt-2.5 md:text-right">

@@ -211,7 +211,7 @@ export const siteEn: SiteData = {
     creditPrefix: "Demo website",
     creditBy: "created by",
     creditQuestion: "Want a website like this for your restaurant?",
-    creditCta: "Talk to me",
+    creditCta: "See my portfolio",
     mediaCredit: "Photos and video: Pexels.",
     rights: "Fictional brand and content.",
   },
