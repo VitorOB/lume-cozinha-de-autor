@@ -6,7 +6,7 @@
 /* ------------------------------------------------------------------ */
 
 export const contact = {
-  whatsappNumber: "", // 5531999999999 — preencher antes de publicar
+  whatsappNumber: "5531993628211", // 5531999999999 — preencher antes de publicar
   whatsappMessage:
     "Olá! Gostaria de reservar uma mesa no Lume. Data: , horário: , pessoas: ",
   reservationUrl: "", // link de plataforma de reservas, se houver
